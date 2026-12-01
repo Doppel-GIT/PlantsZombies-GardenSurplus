@@ -11,7 +11,7 @@ STATS
 HP 		 - 30
 DMG		 - 2.5/3/4 - 30/40/60
 RNG		 - 2
-SPE		 - 0.15 or 0.3, whichever is faster (I don't know MC code)
+SPE		 - 0.3 (faster than zombie)
 #-------------
 QUIRKS
 #-------------
