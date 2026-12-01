@@ -15,10 +15,12 @@ SPE		 - 0.3 (faster than zombie)
 #-------------
 POLE-VAULTING STICK ITEM
 #-------------
-Pole Vault Stick acts like a spear with Lunge I when you M1 (left click) with it.
+Pole Vault Stick acts like a spear with Lunge II when you M1 (left click) with it.
 It also gives you a passive Jump Boost I when equipped in your main hand.
 The Polevault Zombie must use this to attack, rather than the M2 "charge."
 Reference the code of how Skeletons / non-Zombies use spears, if you need to.
+
+Reuse the Diamond Spear as its template! Should make your life easier.
 #-------------
 QUIRKS
 #-------------
