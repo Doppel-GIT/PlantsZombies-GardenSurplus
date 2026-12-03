@@ -1,0 +1,35 @@
+#-------------
+DOLPHIN ZOMBIE
+#-------------
+Biomes 	      	 - Any Ocean Biomes (more common in deep oceans)
+Spawn Conditions - Same as Dolphins, but at night and rarer.
+Rarity           - 7.5/10 (10/10 is SUPER RARE)
+Tag              - N/A
+#-------------
+STATS
+#-------------
+HP 		 - 10
+DMG		 - 2.5/3/4.5
+RNG		 - refer to dolphins
+SPE		 - 1.2 (base dolphin)
+#-------------
+DROPS
+#-------------
+0-1 Raw Cod      (50%)
+0-2 Rotten Flesh (66.67%)
+#-------------
+QUIRKS
+#-------------
+This is an aggressive underwater mob that spawns in pods of 2-4.
+Unlike base pods, baby zombie dolphins can spawn too. Baby zombie dolphins
+do not grow up (because they are zombies).
+
+Zombie dolphins have a reduced detection range for players wearing zombie heads,
+like normal zombies.
+#-------------
+EXTRA NOTES
+#-------------
+Perhaps about 5-10% of normal dolphin spawns should be replaced with zombie ones?
+This is just an estimate!
+
+Reminder that most dolphin riders should spawn in mounted on one of these.
