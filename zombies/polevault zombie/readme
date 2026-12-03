@@ -13,6 +13,11 @@ DMG		 - 4/6/8
 RNG		 - 2 + 2
 SPE		 - 0.3 (faster than zombie)
 #-------------
+DROPS
+#-------------
+1   Pole-Vaulting Stick (5%)
+0-2 Rotten Flesh        (66.67%)
+#-------------
 POLE-VAULTING STICK ITEM
 #-------------
 Pole Vault Stick acts like a spear with Lunge II when you M1 (left click) with it.
@@ -38,4 +43,8 @@ HP 		 - 25
 DMG		 - 2.5/3/4.5
 RNG		 - 2
 SPE		 - 0.23 (base Zombie)
+#-------------
+DROPS
+#-------------
+0-2 Rotten Flesh (66.67%)
 #-------------
