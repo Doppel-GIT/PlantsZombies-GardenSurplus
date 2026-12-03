@@ -13,6 +13,14 @@ DMG		 - 2.5/3/4.5
 RNG		 - 2
 SPE		 - 0.23 (base Zombie)
 #-------------
+DROPS
+#-------------
+0-1 Raw Cod      (25%)
+0-1 Raw Salmon   (25%)
+0-1 Tropical Fish(25%)
+0-1 Pufferfish   (25%)
+0-2 Rotten Flesh (66.67%)
+#-------------
 QUIRKS
 #-------------
 Literally just a Drowned with lower aggro rates or whatever.
@@ -22,5 +30,5 @@ Make it swim with its head below the water if you can, I guess.
 EXTRA NOTES
 #-------------
 Rarity is noted at a 3/10, expecting a Zombie, Drowned, or Browncoat at 1/10.
-Thus, make it a bit rarer than Drowneds, but not by much! Maybe 25% as common?
+Thus, make it a bit rarer than Drowneds, but not by much! Maybe 33% as common?
 This isn't an exact science lol
