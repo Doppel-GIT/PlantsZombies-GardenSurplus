@@ -4,7 +4,7 @@ ROTOBAGA
 Biomes 		 - Cool Biomes
 Spawn Conditions - None, but keep in mind that it needs an air block to float!
 Tag		 - Offense
-Rarity - Epic
+Rarity - Rare
 #-------------
 SUN	 	 - 8
 HP 		 - 15
@@ -12,6 +12,11 @@ HP 		 - 15
 Additional Notes - Technically fires lobbed projectiles, since it fires from ABOVE.
 Can occupy the same "block" as another plant, since it levitates. You have to shovel its
 hitbox to pick it up (duh), so this should be fine.
+
+Like Garlic Drone, it can fly up to 2 blocks higher for a short period if a Zombie is near it.
+Once it runs out of "stamina," it sinks back down (and can be eaten).
+
+Rarely mutates into Garlic Drone (5%) <- flying plant
 
 Does not die of dehydration for obvious reasons.
 #-------------
