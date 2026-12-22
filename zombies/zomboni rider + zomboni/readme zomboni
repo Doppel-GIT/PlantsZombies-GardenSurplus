@@ -1,0 +1,26 @@
+#-------------
+ZOMBONI
+#-------------
+Biomes 	      	 - Any Cold Biomes
+Spawn Conditions - Snowy Weather
+Rarity           - 9.5/10 (10/10 is SUPER RARE)
+Tag              - Mount
+#-------------
+STATS
+#-------------
+HP 		 - 60
+DMG		 - 6/8/10
+RNG		 - 1
+SPE		 - 0.2 (slightly slower than base zombie)
+#-------------
+DROPS
+#-------------
+0-2 Packed Ice   (66.67%)
+3-5 Brainz Alloy (100%)
+#-------------
+QUIRKS
+#-------------
+Spawns ONLY being ridden on by a jockey.
+
+Immune to knockback, the jockey ideally targets plants first.
+#-------------
