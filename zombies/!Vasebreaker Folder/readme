@@ -3,7 +3,7 @@ v1.0
 #-----------------
 VASE CRAFTING
 #-----------------
-Mystery Vase            - Crafted like a Decorated Pot, but put a Brainz Alloy as the top block instead of a Brick.
+Mystery Vase            - Crafted like a Decorated Pot, but put a Brainz Alloy as the top block instead of a Brick. has a 75% chance to spawn a basic zombie, and a 25% chance to drop a common plant.
 Zombie Vase             - Crafted by surrounding a Mystery Vase with 4 rotten flesh. Spawns a special zombie when broken.
 Gargantuar Vase         - Crafted by surrounding a Zombie Vase with 4 Newspaper, Buckets, or any other zombie equipment (of the same type). Spawns a Gargantuar when broken. Purple and SCARY!!! <-- the zombie vase model but purple and maybe 10% bigger idk
 Plant Vase              - Crafted by surrounding a Mystery Vase with 4 sun bottles. Spawns a common (65%), uncommon (25%), or rare (10%) plant when broken.
