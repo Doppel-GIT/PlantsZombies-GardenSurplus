@@ -21,7 +21,14 @@ DROPS
 QUIRKS
 #-------------
 Spawns mainly in raids, but CAN spawn naturally in the overworld rarely.
+Has 10 passive armor while mounted on a Zomboni. This makes killing it
+harder to do while the Zomboni itself is still alive.
 
 Whenever a Zomboni Rider Zombie spawns, it ALWAYS spawns riding a Zomboni
 as a jockey.
 #-------------
+EXTRA NOTES
+#-------------
+The reason it gets armor while mounted is because I want to incentivise
+killing the Zomboni first. If you don't, you get a sick-ass vehicle you
+can drive around. But if not, then this guy becomes easier to deal with.
