@@ -8,19 +8,32 @@ Tag              - Mount
 #-------------
 STATS
 #-------------
-HP 		 - 60
+HP 		 - 40
 DMG		 - 6/8/10
 RNG		 - 1
-SPE		 - 0.2 (slightly slower than base zombie)
+SPE		 - 0.3 (faster than base zombie)
 #-------------
 DROPS
 #-------------
-0-2 Packed Ice   (66.67%)
+0-2 Ice          (66.67%)
 3-5 Brainz Alloy (100%)
 #-------------
 QUIRKS
 #-------------
 Spawns ONLY being ridden on by a jockey.
+The Zomboni only does damage while it is being ridden by a Zombie.
+If the jockey is killed, it becomes a rideable entity like a boat
+or horse.
+
+Rideable traits!
+The Zomboni drives over water like it has frost walker, and leaves
+a layer of snow behind wherever it drives. This snow only spawns
+Bobsled teams IF a Zombie is riding it.
+It can be repaired by giving it Brainz Alloy, like repearing an
+Iron Golem.
 
 Immune to knockback, the jockey ideally targets plants first.
+
+When killed, it does the "KABOOM" animation and explodes, dealing
+10 damage around it in a small radius.
 #-------------
