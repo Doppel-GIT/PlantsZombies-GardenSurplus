@@ -1,1 +1,28 @@
-e
+This file contains Vasebreaker (item) information!
+v1.0
+#-----------------
+VASE CRAFTING
+#-----------------
+Mystery Vase            - Crafted like a Decorated Pot, but put a Brainz Alloy as the top block instead of a Brick.
+Zombie Vase             - Crafted by surrounding a Mystery Vase with 4 rotten flesh. Spawns a special zombie when broken.
+Gargantuar Vase         - Crafted by surrounding a Zombie Vase with 4 Newspaper, Buckets, or any other zombie equipment (of the same type). Spawns a Gargantuar when broken. Purple and SCARY!!! <-- the zombie vase model but purple and maybe 10% bigger idk
+Plant Vase              - Crafted by surrounding a Mystery Vase with 4 sun bottles. Spawns a common (65%), uncommon (25%), or rare (10%) plant when broken.
+#-----------------
+ZOMBIES
+#-----------------
+"basic" zombies (spawns out of mystery vases)
+
+Add to pool (uncommon): Pole-Vault Zombie, Ladder Zombie
+Add to pool (rare): Brickhead Zombie, Pogostick Zombie
+#-----------------
+"special" zombies (spawns out of zombie vases)
+
+All-Star Zombie         - 50%
+Zomboni                 - 5%
+Basketball Catapult     - 5%
+Giga All-Star Zombie    - 1%
+Jack-In-The-Box Zombie  - Leftovers (split evenly)
+Engineer Zombie         - Leftovers (split evenly)
+Soldier Zombie          - Leftovers (split evenly)
+
+NOTE: This is broad strokes. You can balance as you see fit.
