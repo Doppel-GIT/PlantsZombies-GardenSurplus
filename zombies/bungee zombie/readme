@@ -1,0 +1,52 @@
+#-------------
+BUNGEE ZOMBIE
+#-------------
+Biomes 	      	 - N/A
+Spawn Conditions - N/A
+Rarity           - 5/10 (10/10 is SUPER RARE)
+Tag              - Raid Zombie
+#-------------
+STATS
+#-------------
+HP 		 - 40
+DMG		 - N/A
+RNG		 - 1
+SPE		 - N/A
+#-------------
+DROPS
+#-------------
+0-2 Arrow        (33.33%)
+0-2 Rotten Flesh (66.67%)
+#-------------
+QUIRKS
+#-------------
+Obviously gets countered by Umbrella Leaf.
+If killed, it poofs and disappears instead of turning red and dying like most mobs.
+
+Two modes!
+Mode 1 - Ambush
+Drops an arrow onto the plant closest to the player, then does the initialization animation there.
+After 5 seconds of hovering over the plant in idle, it kills it instantly and retreats.
+Give the targeted plant a glowing effect, so players can see what is being targeted.
+
+If the selected plant is NOT within 12 blocks of the player, this Zombie switches to Support mode and drops a Zombie on the selected block instead.
+This is to "prevent" the plant from being instantly killed with no player agency. Dropped zombies may be weak enough for the plants to handle on their own!
+
+#-------------
+
+Mode 2 - Support
+Drops an arrow onto a random block 12-16 blocks away from the defending Plantz Flag.
+After finishing the initialization animation, it does the attack animation and spawns a "random" zombie from the below pool there.
+
+
+Conehead   Zombie       - 40%
+Browncoat  Zombie       - 20%
+Buckethead Zombie       - 15%
+Pogostick  Zombie       - 10%
+Brickhead  Zombie       - 7.5%
+All-Star   Zombie       - 5%
+Jack-In-The-Box Zombie  - 2.5%
+#-------------
+EXTRA NOTES
+#-------------
+You might want to split this into two "different" entities, since 
