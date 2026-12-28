@@ -49,4 +49,5 @@ Jack-In-The-Box Zombie  - 2.5%
 #-------------
 EXTRA NOTES
 #-------------
-You might want to split this into two "different" entities, since 
+You might want to split this into two "different" entities, since both forms function differently.
+Additionally, if you do want to use the spawn egg, you'll have to figure out how that works.
