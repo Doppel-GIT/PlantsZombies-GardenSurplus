@@ -1,19 +1,28 @@
 #-------------
+CONE
+#-------------
+Stats   - +2 Armor, +1 KB Resist, Break 10%
+#-------------
+Changes - Stats
+Change Notes - Nerf from 26.3 update which GIGABUFFED armor.
+#-------------
+
+#-------------
 BUCKET
 #-------------
-Stats   - +1 Armor, +1 KB Resist, Break 5%
+Stats   - +4 Armor, +1 KB Resist, Break 5%
 #-------------
 Changes - Model, Stats
 Change Notes - Updated the model to resemble PvZ's buckethead model.
 Additionally, would be nice if you gave it +1 armor points and +1
-knockback resistance, like the cone and football helmet. Optional.
+knockback resistance, like the cone and football helmet. Optional. <-- P&Z update made Buckets give 15 armor. That's INSANE.
 #-------------
 
 
 #-------------
 BRICK HELMET
 #-------------
-Stats   - +2 Armor, +1 KB Resist, Break 2%
+Stats   - +6 Armor, +1 KB Resist, Break 3% (or whatever football helmet has)
 Bonus   - Limits vision, like a pumpkin!
 #-------------
 Changes - Craftable by placing 5 bricks in a helmet pattern.
